@@ -1,0 +1,20 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60 }}>
+    <Box style={{ width: 1160, height: 600, flexDirection: 'row', alignItems: 'center' }}>
+
+        <Box style={{ width: 340, height: 340, background: '#F2F4F8', justifyContent: 'center', alignItems: 'center' }}>
+            <Text style={{ fontSize: 160, fontWeight: 'bold', color: '#1D46EE', lineHeight: 1, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                01
+            </Text>
+        </Box>
+
+        <Box style={{ flexDirection: 'column', marginLeft: 80, width: 620 }}>
+            <Text style={{ fontSize: 64, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.15 }}>
+                公司概览
+            </Text>
+            <Text style={{ fontSize: 20, color: '#5C636B', lineHeight: 1.7, marginTop: 24 }}>
+                从 1995 年台州路桥的一家机车部件厂，到深交所创业板的空气管理系统供应商。
+            </Text>
+        </Box>
+
+    </Box>
+</Slide>
