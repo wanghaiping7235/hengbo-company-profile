@@ -1,0 +1,22 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60 }}>
+    <Box style={{ width: 1160, height: 600, flexDirection: 'row', alignItems: 'center' }}>
+
+        <Box style={{ flexDirection: 'column', width: 620 }}>
+            <Text style={{ fontSize: 64, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.15 }}>
+                经营与能力
+            </Text>
+            <Text style={{ fontSize: 20, color: '#5C636B', lineHeight: 1.7, marginTop: 24 }}>
+                收入四年复合增长约 17%，产能与研发同步铺开，但利润端仍在消化新品爬坡的成本。
+            </Text>
+        </Box>
+
+        <Box style={{ flex: 1, flexDirection: 'row', justifyContent: 'flex-end' }}>
+            <Box style={{ width: 340, height: 340, background: '#F2F4F8', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: 160, fontWeight: 'bold', color: '#1D46EE', lineHeight: 1, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                    03
+                </Text>
+            </Box>
+        </Box>
+
+    </Box>
+</Slide>
