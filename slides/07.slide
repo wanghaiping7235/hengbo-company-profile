@@ -1,0 +1,105 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+    <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+
+        {/* 页眉 */}
+        <Text style={{ fontSize: 14, color: '#5C636B', letterSpacing: 2, lineHeight: 1.4 }}>
+            02 业务版图
+        </Text>
+        <Box style={{ width: '100%', height: 1, background: '#B7C4F7', marginTop: 8 }} />
+
+        {/* 标题区 */}
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.2, marginTop: 12 }}>
+            燃油车是基本盘，新能源与氢能是新变量
+        </Text>
+        <Text style={{ fontSize: 18, color: '#5C636B', lineHeight: 1.5, marginTop: 6 }}>
+            同一条技术主线——空气与热的管理——被复用到了四类动力形式上。
+        </Text>
+
+        {/* 正文区 */}
+        <Box style={{ flexDirection: 'row', flex: 1, marginTop: 20 }}>
+
+            {/* 左：主色实块 */}
+            <Box style={{ width: 300, background: '#1D46EE', padding: 36, flexDirection: 'column', justifyContent: 'space-between' }}>
+                <Box style={{ flexDirection: 'column' }}>
+                    <Text style={{ fontSize: 16, color: '#C9D4FA', letterSpacing: 2, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                        PRODUCT MATRIX
+                    </Text>
+                    <Text style={{ fontSize: 36, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.3, marginTop: 14 }}>
+                        四大业务板块
+                    </Text>
+                    <Box style={{ width: 40, height: 1, background: '#8FA6F2', marginTop: 22 }} />
+                    <Text style={{ fontSize: 16, color: '#E4E9FB', lineHeight: 1.75, marginTop: 22 }}>
+                        从摩托车滤清器起家，逐步把进气、热管理与空气净化做成平台化能力。
+                    </Text>
+                </Box>
+                <Text style={{ fontSize: 14, color: '#C9D4FA', letterSpacing: 1.5, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                    ICE / HEV / BEV / FCEV
+                </Text>
+            </Box>
+
+            {/* 右：四行业务 */}
+            <Box style={{ flex: 1, flexDirection: 'column', paddingLeft: 44 }}>
+
+                {/* 01 */}
+                <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center', borderBottom: '1px solid #D0D0D0' }}>
+                    <Text style={{ width: 52, fontSize: 22, fontWeight: 'bold', color: '#1D46EE', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>01</Text>
+                    <Box style={{ flex: 1, flexDirection: 'column' }}>
+                        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.3 }}>燃油与混动进气系统</Text>
+                        <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 1.6, marginTop: 6 }}>空气滤清器、进气歧管、谐振腔、燃油蒸发控制、冷却模块、内外饰件</Text>
+                    </Box>
+                    <Box style={{ width: 130, flexDirection: 'column', alignItems: 'flex-end' }}>
+                        <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1D46EE' }}>主力业务</Text>
+                        <Text style={{ fontSize: 14, color: '#5C636B', marginTop: 4 }}>收入基本盘</Text>
+                    </Box>
+                </Box>
+
+                {/* 02 */}
+                <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center', borderBottom: '1px solid #D0D0D0' }}>
+                    <Text style={{ width: 52, fontSize: 22, fontWeight: 'bold', color: '#1D46EE', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>02</Text>
+                    <Box style={{ flex: 1, flexDirection: 'column' }}>
+                        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.3 }}>新能源纯电热管理</Text>
+                        <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 1.6, marginTop: 6 }}>前端模块、电子水泵、热管理管路、座舱空气管理与空气净化</Text>
+                    </Box>
+                    <Box style={{ width: 130, flexDirection: 'column', alignItems: 'flex-end' }}>
+                        <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1D46EE' }}>增长业务</Text>
+                        <Text style={{ fontSize: 14, color: '#5C636B', marginTop: 4 }}>单车价值更高</Text>
+                    </Box>
+                </Box>
+
+                {/* 03 */}
+                <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center', borderBottom: '1px solid #D0D0D0' }}>
+                    <Text style={{ width: 52, fontSize: 22, fontWeight: 'bold', color: '#1D46EE', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>03</Text>
+                    <Box style={{ flex: 1, flexDirection: 'column' }}>
+                        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.3 }}>氢燃料电池系统</Text>
+                        <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 1.6, marginTop: 6 }}>空压机、增湿器、氢气循环泵、去离子器等关键零部件</Text>
+                    </Box>
+                    <Box style={{ width: 130, flexDirection: 'column', alignItems: 'flex-end' }}>
+                        <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#5C636B' }}>前沿布局</Text>
+                        <Text style={{ fontSize: 14, color: '#5C636B', marginTop: 4 }}>当期贡献有限</Text>
+                    </Box>
+                </Box>
+
+                {/* 04 */}
+                <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center' }}>
+                    <Text style={{ width: 52, fontSize: 22, fontWeight: 'bold', color: '#1D46EE', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>04</Text>
+                    <Box style={{ flex: 1, flexDirection: 'column' }}>
+                        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.3 }}>大健康 HBKang</Text>
+                        <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 1.6, marginTop: 6 }}>车载与家用空气净化、消毒杀菌、健康过滤材料</Text>
+                    </Box>
+                    <Box style={{ width: 130, flexDirection: 'column', alignItems: 'flex-end' }}>
+                        <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#5C636B' }}>消费延伸</Text>
+                        <Text style={{ fontSize: 14, color: '#5C636B', marginTop: 4 }}>自有品牌试水</Text>
+                    </Box>
+                </Box>
+
+            </Box>
+        </Box>
+
+    </Box>
+
+    {/* 页脚 */}
+    <Box style={{ position: 'absolute', top: 670, left: 60, right: 60, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5C636B' }}>恒勃股份 · 公司介绍</Text>
+        <Text style={{ fontSize: 14, color: '#5C636B', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>07 / 12</Text>
+    </Box>
+</Slide>
