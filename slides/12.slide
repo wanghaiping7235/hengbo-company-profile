@@ -1,0 +1,42 @@
+<Slide style={{ width: 1280, height: 720, background: '#15181C', padding: 60 }}>
+    <Box style={{ width: 1160, height: 600, flexDirection: 'row', alignItems: 'center' }}>
+
+        {/* 左：金句 + 落款 */}
+        <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center' }}>
+
+            <Text style={{ fontSize: 14, color: '#8FA6F2', letterSpacing: 3, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                HENGBO HOLDINGS · SINCE 1995
+            </Text>
+
+            <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.25, marginTop: 26 }}>
+                恒心永继，勃勃生机
+            </Text>
+
+            <Box style={{ width: 80, height: 3, background: '#1D46EE', marginTop: 34 }} />
+
+            <Box style={{ flexDirection: 'column', marginTop: 34 }}>
+                <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.6 }}>
+                    恒勃控股股份有限公司
+                </Text>
+                <Text style={{ fontSize: 16, color: '#A8AEB5', lineHeight: 1.9, marginTop: 10 }}>
+                    浙江省台州市路桥区海昌路 1500 号
+                </Text>
+                <Text style={{ fontSize: 16, color: '#A8AEB5', lineHeight: 1.9 }}>
+                    www.chinahengbo.com
+                </Text>
+            </Box>
+
+        </Box>
+
+        {/* 右：主色块 */}
+        <Box style={{ width: 260, height: 260, background: '#1D46EE', flexDirection: 'column', justifyContent: 'center', alignItems: 'center' }}>
+            <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#FFFFFF', lineHeight: 1.1, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                301225
+            </Text>
+            <Text style={{ fontSize: 15, color: '#D6DEFB', marginTop: 14, letterSpacing: 1.5 }}>
+                深交所创业板
+            </Text>
+        </Box>
+
+    </Box>
+</Slide>
