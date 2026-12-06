@@ -55,17 +55,15 @@
                 {/* 专利 */}
                 <Box style={{ flexDirection: 'row', alignItems: 'flex-end', borderBottom: '1px solid #D0D0D0', paddingBottom: 20 }}>
                     <Box style={{ flexDirection: 'column', width: 210 }}>
-                        <Text style={{ fontSize: 15, color: '#5C636B' }}>授权专利</Text>
+                        <Text style={{ fontSize: 15, color: '#5C636B' }}>授权专利（件）</Text>
                         <Box style={{ flexDirection: 'row', alignItems: 'flex-end' }}>
                             <Text style={{ fontSize: 96, fontWeight: 'bold', color: '#1D46EE', lineHeight: 1.05, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>133</Text>
-                            <Text style={{ fontSize: 18, color: '#1D46EE', marginLeft: 8, marginBottom: 14 }}>件</Text>
                         </Box>
                     </Box>
                     <Box style={{ flex: 1, flexDirection: 'column', paddingBottom: 10 }}>
                         <Text style={{ fontSize: 16, color: '#1F2328', lineHeight: 1.9 }}>发明专利 11 件</Text>
                         <Text style={{ fontSize: 16, color: '#1F2328', lineHeight: 1.9 }}>实用新型 107 件</Text>
                         <Text style={{ fontSize: 16, color: '#1F2328', lineHeight: 1.9 }}>外观设计 15 件</Text>
-                        <Text style={{ fontSize: 14, color: '#5C636B', marginTop: 4 }}>研发投入 ≥ 年销售收入 5%</Text>
                     </Box>
                 </Box>
 
@@ -78,6 +76,7 @@
                         <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 2 }}>浙江省企业技术中心</Text>
                         <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 2 }}>CNAS 认可实验室</Text>
                         <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 2 }}>独家起草行业标准</Text>
+                        <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1D46EE', lineHeight: 2 }}>研发投入 ≥ 年收入 5%</Text>
                     </Box>
 
                     <Box style={{ flex: 1, flexDirection: 'column', paddingLeft: 24, borderLeft: '1px solid #D0D0D0' }}>
