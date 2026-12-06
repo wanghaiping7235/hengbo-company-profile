@@ -1,0 +1,26 @@
+<Slide style={{ width: 1280, height: 720, background: '#F2F4F8', padding: 60 }}>
+    <Box style={{ width: 1160, height: 600, position: 'relative' }}>
+
+        {/* 超大编号，左上出血位 */}
+        <Text style={{ position: 'absolute', left: 0, top: 6, fontSize: 240, fontWeight: 'bold', color: '#DDE2EC', lineHeight: 1, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+            02
+        </Text>
+
+        {/* 章节名，错位落右下 */}
+        <Box style={{ position: 'absolute', left: 420, top: 250, width: 700, flexDirection: 'column' }}>
+            <Box style={{ width: 64, height: 6, background: '#1D46EE' }} />
+            <Text style={{ fontSize: 64, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.15, marginTop: 28 }}>
+                业务版图
+            </Text>
+            <Text style={{ fontSize: 20, color: '#5C636B', lineHeight: 1.7, marginTop: 24 }}>
+                四条产品线覆盖燃油、纯电、氢能与大健康，进气系统是基本盘，新能源热管理与座舱空气管理是第二增长曲线。
+            </Text>
+        </Box>
+
+        {/* 右下角英文锚点 */}
+        <Text style={{ position: 'absolute', left: 420, top: 512, fontSize: 14, color: '#5C636B', letterSpacing: 3, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+            PRODUCT PORTFOLIO
+        </Text>
+
+    </Box>
+</Slide>
