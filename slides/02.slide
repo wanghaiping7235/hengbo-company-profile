@@ -1,0 +1,50 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+    <Box style={{ width: 1160, height: 600, flexDirection: 'column', justifyContent: 'center' }}>
+
+        <Box style={{ flexDirection: 'column' }}>
+            <Text style={{ fontSize: 48, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.1 }}>
+                目录
+            </Text>
+            <Text style={{ fontSize: 13, color: '#5C636B', letterSpacing: 4, marginTop: 10, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                CONTENTS
+            </Text>
+        </Box>
+
+        <Box style={{ flexDirection: 'column', marginTop: 64 }}>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', height: 88, borderBottom: '1px solid #D0D0D0' }}>
+                <Text style={{ width: 90, fontSize: 20, color: '#6E8BC4', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                    01
+                </Text>
+                <Text style={{ flex: 1, fontSize: 32, fontWeight: 'bold', color: '#1F2328' }}>
+                    公司概览
+                </Text>
+                <Text style={{ fontSize: 16, color: '#5C636B', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                    P03
+                </Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', height: 88, borderBottom: '1px solid #D0D0D0' }}>
+                <Text style={{ width: 90, fontSize: 20, color: '#6E8BC4', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                    02
+                </Text>
+                <Text style={{ flex: 1, fontSize: 32, fontWeight: 'bold', color: '#1F2328' }}>
+                    业务版图
+                </Text>
+                <Text style={{ fontSize: 16, color: '#5C636B', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                    P06
+                </Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', alignItems: 'center', height: 88 }}>
+                <Text style={{ width: 90, fontSize: 20, color: '#6E8BC4', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                    03
+                </Text>
+                <Text style={{ flex: 1, fontSize: 32, fontWeight: 'bold', color: '#1F2328' }}>
+                    经营与能力
+                </Text>
+                <Text style={{ fontSize: 16, color: '#5C636B', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                    P09
+                </Text>
+            </Box>
+        </Box>
+
+    </Box>
+</Slide>
