@@ -1,0 +1,103 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+    <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+
+        {/* 页眉 */}
+        <Text style={{ fontSize: 14, color: '#5C636B', letterSpacing: 2, lineHeight: 1.4 }}>
+            02 业务版图
+        </Text>
+        <Box style={{ width: '100%', height: 1, background: '#B7C4F7', marginTop: 8 }} />
+
+        {/* 标题区 */}
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.2, marginTop: 12 }}>
+            已进入本田、铃木、雅马哈的全球采购体系
+        </Text>
+        <Text style={{ fontSize: 18, color: '#5C636B', lineHeight: 1.5, marginTop: 6 }}>
+            客户结构横跨合资、自主、豪华品牌与通机巨头，单一客户依赖度较低。
+        </Text>
+
+        {/* 正文区 */}
+        <Box style={{ flex: 1, flexDirection: 'column', marginTop: 24 }}>
+
+            {/* 三栏客户 */}
+            <Box style={{ flexDirection: 'row' }}>
+
+                <Box style={{ width: 420, flexDirection: 'column', paddingRight: 36 }}>
+                    <Text style={{ fontSize: 14, color: '#1D46EE', letterSpacing: 2, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                        AUTOMOTIVE
+                    </Text>
+                    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1F2328', marginTop: 8 }}>汽车</Text>
+                    <Box style={{ width: 32, height: 1, background: '#1D46EE', marginTop: 14 }} />
+                    <Text style={{ fontSize: 19, color: '#1F2328', lineHeight: 2.05, marginTop: 14 }}>
+                        奔驰、比亚迪、理想、吉利、奇瑞、长城、赛力斯、上汽通用五菱、广汽
+                    </Text>
+                    <Text style={{ fontSize: 15, color: '#5C636B', lineHeight: 1.6, marginTop: 10 }}>
+                        覆盖合资与自主、燃油与新能源同步配套
+                    </Text>
+                </Box>
+
+                <Box style={{ width: 380, flexDirection: 'column', paddingLeft: 36, paddingRight: 36, borderLeft: '1px solid #D0D0D0' }}>
+                    <Text style={{ fontSize: 14, color: '#5C636B', letterSpacing: 2, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                        MOTORCYCLE
+                    </Text>
+                    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1F2328', marginTop: 8 }}>摩托车</Text>
+                    <Box style={{ width: 32, height: 1, background: '#D0D0D0', marginTop: 14 }} />
+                    <Text style={{ fontSize: 19, color: '#1F2328', lineHeight: 2.05, marginTop: 14 }}>
+                        宝马、本田、雅马哈、铃木、KTM、春风动力、豪爵
+                    </Text>
+                    <Text style={{ fontSize: 15, color: '#5C636B', lineHeight: 1.6, marginTop: 10 }}>
+                        起家业务，进入四大国际品牌全球采购体系
+                    </Text>
+                </Box>
+
+                <Box style={{ flex: 1, flexDirection: 'column', paddingLeft: 36, borderLeft: '1px solid #D0D0D0' }}>
+                    <Text style={{ fontSize: 14, color: '#5C636B', letterSpacing: 2, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                        GENERAL PURPOSE
+                    </Text>
+                    <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#1F2328', marginTop: 8 }}>通用机械</Text>
+                    <Box style={{ width: 32, height: 1, background: '#D0D0D0', marginTop: 14 }} />
+                    <Text style={{ fontSize: 19, color: '#1F2328', lineHeight: 2.05, marginTop: 14 }}>
+                        雅马哈、川崎、科勒、富世华
+                    </Text>
+                    <Text style={{ fontSize: 15, color: '#5C636B', lineHeight: 1.6, marginTop: 10 }}>
+                        小型通机与园林机械配套
+                    </Text>
+                </Box>
+
+            </Box>
+
+            {/* 下部：收入结构 */}
+            <Box style={{ flexDirection: 'column', marginTop: 44 }}>
+                <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center' }}>
+                        <Box style={{ width: 12, height: 12, background: '#1D46EE' }} />
+                        <Text style={{ fontSize: 17, color: '#1F2328', marginLeft: 10 }}>境内</Text>
+                        <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#1D46EE', marginLeft: 10, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>5.89 亿元 / 78.16%</Text>
+                        <Box style={{ width: 12, height: 12, background: '#6E8BC4', marginLeft: 44 }} />
+                        <Text style={{ fontSize: 17, color: '#1F2328', marginLeft: 10 }}>境外</Text>
+                        <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#5C636B', marginLeft: 10, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>1.65 亿元 / 21.84%</Text>
+                    </Box>
+                    <Text style={{ fontSize: 14, color: '#5C636B' }}>2026 年上半年 · 合计 7.54 亿元</Text>
+                </Box>
+                <Box style={{ flexDirection: 'row', height: 44, marginTop: 12 }}>
+                    <Box style={{ width: '78.16%', background: '#1D46EE' }} />
+                    <Box style={{ width: '21.84%', background: '#6E8BC4' }} />
+                </Box>
+            </Box>
+
+            {/* 结论条 */}
+            <Box style={{ marginTop: 'auto', flexDirection: 'row', alignItems: 'center', background: '#F2F4F8', borderLeft: '4px solid #1D46EE', paddingLeft: 24, paddingRight: 24, paddingTop: 18, paddingBottom: 18 }}>
+                <Text style={{ fontSize: 18, color: '#1F2328', lineHeight: 1.6 }}>
+                    判断：境外收入占 21.84%，全球化仍处早期；汽车客户已取代摩托车，成为收入增长的主引擎。
+                </Text>
+            </Box>
+
+        </Box>
+
+    </Box>
+
+    {/* 页脚 */}
+    <Box style={{ position: 'absolute', top: 670, left: 60, right: 60, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5C636B' }}>恒勃股份 · 公司介绍</Text>
+        <Text style={{ fontSize: 14, color: '#5C636B', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>08 / 12</Text>
+    </Box>
+</Slide>
