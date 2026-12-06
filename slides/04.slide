@@ -1,0 +1,98 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+    <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+
+        {/* 页眉 */}
+        <Text style={{ fontSize: 14, color: '#5C636B', letterSpacing: 2, lineHeight: 1.4 }}>
+            01 公司概览
+        </Text>
+        <Box style={{ width: '100%', height: 1, background: '#B7C4F7', marginTop: 8 }} />
+
+        {/* 标题区 */}
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.2, marginTop: 12 }}>
+            1995 年起步的滤清器厂，如今配套 100 多家主机厂
+        </Text>
+        <Text style={{ fontSize: 18, color: '#5C636B', lineHeight: 1.5, marginTop: 6 }}>
+            以空气滤清技术为核心，2023 年 6 月登陆深交所创业板。
+        </Text>
+
+        {/* 正文区 */}
+        <Box style={{ flexDirection: 'row', flex: 1, marginTop: 20 }}>
+
+            {/* 左：巨型数字 */}
+            <Box style={{ width: 460, flexDirection: 'column', justifyContent: 'center' }}>
+                <Text style={{ fontSize: 16, color: '#5C636B' }}>
+                    2025 年营业收入
+                </Text>
+                <Box style={{ flexDirection: 'row', alignItems: 'flex-end', marginTop: 8 }}>
+                    <Text style={{ fontSize: 110, fontWeight: 'bold', color: '#1D46EE', lineHeight: 1, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                        11.40
+                    </Text>
+                    <Text style={{ fontSize: 24, color: '#1D46EE', marginLeft: 10, marginBottom: 12 }}>
+                        亿元
+                    </Text>
+                </Box>
+                <Text style={{ fontSize: 18, color: '#1F2328', lineHeight: 1.7, marginTop: 20, width: 400 }}>
+                    2022 年至今收入从 7.13 亿元增至 11.40 亿元，年均复合增速约 17%。
+                </Text>
+            </Box>
+
+            {/* 右：KPI 网格 */}
+            <Box style={{ flex: 1, borderLeft: '1px solid #D0D0D0', paddingLeft: 48, flexDirection: 'column' }}>
+
+                <Box style={{ flexDirection: 'row', borderBottom: '1px solid #D0D0D0', paddingBottom: 24 }}>
+                    <Box style={{ flex: 1, flexDirection: 'column' }}>
+                        <Text style={{ fontSize: 16, color: '#5C636B' }}>归母净利润</Text>
+                        <Box style={{ flexDirection: 'row', alignItems: 'flex-end', marginTop: 8 }}>
+                            <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.1, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                                1.36
+                            </Text>
+                            <Text style={{ fontSize: 18, color: '#1F2328', marginLeft: 6, marginBottom: 6 }}>亿元</Text>
+                        </Box>
+                        <Text style={{ fontSize: 16, color: '#C0392B', marginTop: 6 }}>▲ 3.8% 同比</Text>
+                    </Box>
+                    <Box style={{ flex: 1, flexDirection: 'column' }}>
+                        <Text style={{ fontSize: 16, color: '#5C636B' }}>员工人数</Text>
+                        <Box style={{ flexDirection: 'row', alignItems: 'flex-end', marginTop: 8 }}>
+                            <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.1, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                                2,798
+                            </Text>
+                            <Text style={{ fontSize: 18, color: '#1F2328', marginLeft: 6, marginBottom: 6 }}>人</Text>
+                        </Box>
+                        <Text style={{ fontSize: 16, color: '#5C636B', marginTop: 6 }}>台州、江门、铜梁、常州四地</Text>
+                    </Box>
+                </Box>
+
+                <Box style={{ flexDirection: 'row', paddingTop: 24 }}>
+                    <Box style={{ flex: 1, flexDirection: 'column' }}>
+                        <Text style={{ fontSize: 16, color: '#5C636B' }}>配套主机厂</Text>
+                        <Box style={{ flexDirection: 'row', alignItems: 'flex-end', marginTop: 8 }}>
+                            <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.1, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                                100
+                            </Text>
+                            <Text style={{ fontSize: 18, color: '#1F2328', marginLeft: 6, marginBottom: 6 }}>家以上</Text>
+                        </Box>
+                        <Text style={{ fontSize: 16, color: '#5C636B', marginTop: 6 }}>含本田、铃木、雅马哈全球采购体系</Text>
+                    </Box>
+                    <Box style={{ flex: 1, flexDirection: 'column' }}>
+                        <Text style={{ fontSize: 16, color: '#5C636B' }}>生产基地</Text>
+                        <Box style={{ flexDirection: 'row', alignItems: 'flex-end', marginTop: 8 }}>
+                            <Text style={{ fontSize: 44, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.1, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                                4
+                            </Text>
+                            <Text style={{ fontSize: 18, color: '#1F2328', marginLeft: 6, marginBottom: 6 }}>大</Text>
+                        </Box>
+                        <Text style={{ fontSize: 16, color: '#5C636B', marginTop: 6 }}>另设东南亚基地与德、日、美布点</Text>
+                    </Box>
+                </Box>
+
+            </Box>
+        </Box>
+
+    </Box>
+
+    {/* 页脚 */}
+    <Box style={{ position: 'absolute', top: 670, left: 60, right: 60, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5C636B' }}>恒勃股份 · 公司介绍</Text>
+        <Text style={{ fontSize: 14, color: '#5C636B', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>04 / 12</Text>
+    </Box>
+</Slide>
