@@ -1,0 +1,103 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+    <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+
+        {/* 页眉 */}
+        <Text style={{ fontSize: 14, color: '#5C636B', letterSpacing: 2, lineHeight: 1.4 }}>
+            03 经营与能力
+        </Text>
+        <Box style={{ width: '100%', height: 1, background: '#B7C4F7', marginTop: 8 }} />
+
+        {/* 标题区 */}
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.2, marginTop: 12 }}>
+            四大基地 + 133 件授权专利，撑起同步开发能力
+        </Text>
+        <Text style={{ fontSize: 18, color: '#5C636B', lineHeight: 1.5, marginTop: 6 }}>
+            产能跟着主机厂走，研发留在总部；这是零部件企业典型的「近地配套 + 集中研发」结构。
+        </Text>
+
+        {/* 正文区 */}
+        <Box style={{ flexDirection: 'row', flex: 1, marginTop: 24 }}>
+
+            {/* 左：四大基地 */}
+            <Box style={{ width: 520, flexDirection: 'column', paddingRight: 44 }}>
+                <Text style={{ fontSize: 14, color: '#1D46EE', letterSpacing: 2, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>
+                    MANUFACTURING FOOTPRINT
+                </Text>
+                <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1F2328', marginTop: 8 }}>四大生产基地</Text>
+
+                <Box style={{ flexDirection: 'column', flex: 1, marginTop: 16 }}>
+                    <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center', borderBottom: '1px solid #D0D0D0' }}>
+                        <Text style={{ width: 34, fontSize: 16, color: '#5C636B', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>01</Text>
+                        <Text style={{ width: 150, fontSize: 24, fontWeight: 'bold', color: '#1F2328' }}>台州</Text>
+                        <Text style={{ flex: 1, fontSize: 16, color: '#5C636B', lineHeight: 1.55 }}>总部所在地，研发中心与主生产基地</Text>
+                    </Box>
+                    <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center', borderBottom: '1px solid #D0D0D0' }}>
+                        <Text style={{ width: 34, fontSize: 16, color: '#5C636B', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>02</Text>
+                        <Text style={{ width: 150, fontSize: 24, fontWeight: 'bold', color: '#1F2328' }}>广东江门</Text>
+                        <Text style={{ flex: 1, fontSize: 16, color: '#5C636B', lineHeight: 1.55 }}>华南配套，贴近广汽、比亚迪等客户</Text>
+                    </Box>
+                    <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center', borderBottom: '1px solid #D0D0D0' }}>
+                        <Text style={{ width: 34, fontSize: 16, color: '#5C636B', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>03</Text>
+                        <Text style={{ width: 150, fontSize: 24, fontWeight: 'bold', color: '#1F2328' }}>重庆铜梁</Text>
+                        <Text style={{ flex: 1, fontSize: 16, color: '#5C636B', lineHeight: 1.55 }}>西南配套，服务赛力斯、长安体系</Text>
+                    </Box>
+                    <Box style={{ flex: 1, flexDirection: 'row', alignItems: 'center' }}>
+                        <Text style={{ width: 34, fontSize: 16, color: '#5C636B', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>04</Text>
+                        <Text style={{ width: 150, fontSize: 24, fontWeight: 'bold', color: '#1F2328' }}>江苏常州</Text>
+                        <Text style={{ flex: 1, fontSize: 16, color: '#5C636B', lineHeight: 1.55 }}>华东配套，新能源热管理产品基地</Text>
+                    </Box>
+                </Box>
+            </Box>
+
+            {/* 右：专利 + 研发 + 全球 */}
+            <Box style={{ flex: 1, flexDirection: 'column', borderLeft: '1px solid #D0D0D0', paddingLeft: 44 }}>
+
+                {/* 专利 */}
+                <Box style={{ flexDirection: 'row', alignItems: 'flex-end', borderBottom: '1px solid #D0D0D0', paddingBottom: 20 }}>
+                    <Box style={{ flexDirection: 'column', width: 210 }}>
+                        <Text style={{ fontSize: 15, color: '#5C636B' }}>授权专利</Text>
+                        <Box style={{ flexDirection: 'row', alignItems: 'flex-end' }}>
+                            <Text style={{ fontSize: 96, fontWeight: 'bold', color: '#1D46EE', lineHeight: 1.05, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>133</Text>
+                            <Text style={{ fontSize: 18, color: '#1D46EE', marginLeft: 8, marginBottom: 14 }}>件</Text>
+                        </Box>
+                    </Box>
+                    <Box style={{ flex: 1, flexDirection: 'column', paddingBottom: 10 }}>
+                        <Text style={{ fontSize: 16, color: '#1F2328', lineHeight: 1.9 }}>发明专利 11 件</Text>
+                        <Text style={{ fontSize: 16, color: '#1F2328', lineHeight: 1.9 }}>实用新型 107 件</Text>
+                        <Text style={{ fontSize: 16, color: '#1F2328', lineHeight: 1.9 }}>外观设计 15 件</Text>
+                        <Text style={{ fontSize: 14, color: '#5C636B', marginTop: 4 }}>研发投入 ≥ 年销售收入 5%</Text>
+                    </Box>
+                </Box>
+
+                {/* 研发平台 / 全球布点 */}
+                <Box style={{ flexDirection: 'row', flex: 1, paddingTop: 20 }}>
+
+                    <Box style={{ flex: 1, flexDirection: 'column', paddingRight: 24 }}>
+                        <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1F2328' }}>研发平台</Text>
+                        <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 2 }}>浙江省企业研究院</Text>
+                        <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 2 }}>浙江省企业技术中心</Text>
+                        <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 2 }}>CNAS 认可实验室</Text>
+                        <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 2 }}>独家起草行业标准</Text>
+                    </Box>
+
+                    <Box style={{ flex: 1, flexDirection: 'column', paddingLeft: 24, borderLeft: '1px solid #D0D0D0' }}>
+                        <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1F2328' }}>全球布点</Text>
+                        <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 2 }}>东南亚生产基地</Text>
+                        <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 2 }}>德国办事处</Text>
+                        <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 2 }}>日本株式会社</Text>
+                        <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 2 }}>美国办事处</Text>
+                    </Box>
+
+                </Box>
+
+            </Box>
+        </Box>
+
+    </Box>
+
+    {/* 页脚 */}
+    <Box style={{ position: 'absolute', top: 670, left: 60, right: 60, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5C636B' }}>恒勃股份 · 公司介绍</Text>
+        <Text style={{ fontSize: 14, color: '#5C636B', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>11 / 12</Text>
+    </Box>
+</Slide>
