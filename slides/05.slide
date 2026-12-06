@@ -1,0 +1,133 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 60, position: 'relative' }}>
+    <Box style={{ width: 1160, height: 600, flexDirection: 'column' }}>
+
+        {/* 页眉 */}
+        <Text style={{ fontSize: 14, color: '#5C636B', letterSpacing: 2, lineHeight: 1.4 }}>
+            01 公司概览
+        </Text>
+        <Box style={{ width: '100%', height: 1, background: '#B7C4F7', marginTop: 8 }} />
+
+        {/* 标题区 */}
+        <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.2, marginTop: 12 }}>
+            三个关键节点：起草行业标准、挂牌新三板、登陆创业板
+        </Text>
+        <Text style={{ fontSize: 18, color: '#5C636B', lineHeight: 1.5, marginTop: 6 }}>
+            1995 年至今，产品从摩托车滤清器扩展到汽车进气、新能源与氢能系统。
+        </Text>
+
+        {/* 正文区 */}
+        <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center', marginTop: 24 }}>
+
+            {/* 事件名 */}
+            <Box style={{ flexDirection: 'row', gap: 16 }}>
+                <Box style={{ width: 180 }}>
+                    <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.4 }}>机车部件厂成立</Text>
+                </Box>
+                <Box style={{ width: 180 }}>
+                    <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.4 }}>恒勃控股奠基</Text>
+                </Box>
+                <Box style={{ width: 180 }}>
+                    <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1D46EE', lineHeight: 1.4 }}>独家起草行业标准</Text>
+                </Box>
+                <Box style={{ width: 180 }}>
+                    <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.4 }}>挂牌新三板</Text>
+                </Box>
+                <Box style={{ width: 180 }}>
+                    <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1D46EE', lineHeight: 1.4 }}>创业板上市</Text>
+                </Box>
+                <Box style={{ width: 180 }}>
+                    <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1F2328', lineHeight: 1.4 }}>四大基地成型</Text>
+                </Box>
+            </Box>
+
+            {/* 轴线 + 年份 */}
+            <Box style={{ flexDirection: 'row', marginTop: 12 }}>
+                <Box style={{ width: 180, flexDirection: 'column', alignItems: 'center' }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', width: '100%', height: 12 }}>
+                        <Box style={{ flex: 1, height: 1, background: '#D0D0D0' }} />
+                        <Box style={{ width: 12, height: 12, borderRadius: 6, background: '#1F2328' }} />
+                        <Box style={{ flex: 1, height: 1, background: '#D0D0D0' }} />
+                    </Box>
+                    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1F2328', marginTop: 12, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>1995</Text>
+                </Box>
+                <Box style={{ width: 180, flexDirection: 'column', alignItems: 'center' }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', width: '100%', height: 12 }}>
+                        <Box style={{ flex: 1, height: 1, background: '#D0D0D0' }} />
+                        <Box style={{ width: 12, height: 12, borderRadius: 6, background: '#1F2328' }} />
+                        <Box style={{ flex: 1, height: 1, background: '#D0D0D0' }} />
+                    </Box>
+                    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1F2328', marginTop: 12, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>2005</Text>
+                </Box>
+                <Box style={{ width: 180, flexDirection: 'column', alignItems: 'center' }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', width: '100%', height: 12 }}>
+                        <Box style={{ flex: 1, height: 1, background: '#1D46EE' }} />
+                        <Box style={{ width: 12, height: 12, borderRadius: 6, background: '#1D46EE' }} />
+                        <Box style={{ flex: 1, height: 1, background: '#1D46EE' }} />
+                    </Box>
+                    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1D46EE', marginTop: 12, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>2008</Text>
+                </Box>
+                <Box style={{ width: 180, flexDirection: 'column', alignItems: 'center' }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', width: '100%', height: 12 }}>
+                        <Box style={{ flex: 1, height: 1, background: '#D0D0D0' }} />
+                        <Box style={{ width: 12, height: 12, borderRadius: 6, background: '#1F2328' }} />
+                        <Box style={{ flex: 1, height: 1, background: '#D0D0D0' }} />
+                    </Box>
+                    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1F2328', marginTop: 12, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>2015</Text>
+                </Box>
+                <Box style={{ width: 180, flexDirection: 'column', alignItems: 'center' }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', width: '100%', height: 12 }}>
+                        <Box style={{ flex: 1, height: 1, background: '#1D46EE' }} />
+                        <Box style={{ width: 12, height: 12, borderRadius: 6, background: '#1D46EE' }} />
+                        <Box style={{ flex: 1, height: 1, background: '#1D46EE' }} />
+                    </Box>
+                    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1D46EE', marginTop: 12, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>2023</Text>
+                </Box>
+                <Box style={{ width: 180, flexDirection: 'column', alignItems: 'center' }}>
+                    <Box style={{ flexDirection: 'row', alignItems: 'center', width: '100%', height: 12 }}>
+                        <Box style={{ flex: 1, height: 1, background: '#D0D0D0' }} />
+                        <Box style={{ width: 12, height: 12, borderRadius: 6, background: '#1F2328' }} />
+                        <Box style={{ flex: 1, height: 1, background: '#D0D0D0' }} />
+                    </Box>
+                    <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1F2328', marginTop: 12, fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>2026</Text>
+                </Box>
+            </Box>
+
+            {/* 事件说明 */}
+            <Box style={{ flexDirection: 'row', gap: 16, marginTop: 22 }}>
+                <Box style={{ width: 180 }}>
+                    <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 1.7 }}>以摩托车空气滤清器起家</Text>
+                </Box>
+                <Box style={{ width: 180 }}>
+                    <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 1.7 }}>股份制改造，切入汽车配套</Text>
+                </Box>
+                <Box style={{ width: 180 }}>
+                    <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 1.7 }}>起草《摩托车和轻便摩托车空滤器》行业标准</Text>
+                </Box>
+                <Box style={{ width: 180 }}>
+                    <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 1.7 }}>登陆新三板，对接资本市场</Text>
+                </Box>
+                <Box style={{ width: 180 }}>
+                    <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 1.7 }}>6 月在创业板上市，代码 301225</Text>
+                </Box>
+                <Box style={{ width: 180 }}>
+                    <Text style={{ fontSize: 16, color: '#5C636B', lineHeight: 1.7 }}>台州、江门、铜梁、常州四基地建成</Text>
+                </Box>
+            </Box>
+
+        </Box>
+
+        {/* 结论条 */}
+        <Box style={{ flexDirection: 'row', alignItems: 'center', background: '#F2F4F8', borderLeft: '4px solid #1D46EE', paddingLeft: 24, paddingRight: 24, paddingTop: 16, paddingBottom: 16 }}>
+            <Text style={{ fontSize: 18, color: '#1F2328', lineHeight: 1.6 }}>
+                从一家机车部件厂到上市公司走了 28 年，再用三年时间把四个基地和海外布点铺开。
+            </Text>
+        </Box>
+
+    </Box>
+
+    {/* 页脚 */}
+    <Box style={{ position: 'absolute', top: 670, left: 60, right: 60, flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 14, color: '#5C636B' }}>恒勃股份 · 公司介绍</Text>
+        <Text style={{ fontSize: 14, color: '#5C636B', fontFamily: "'Inter','Source Han Sans SC',sans-serif" }}>05 / 12</Text>
+    </Box>
+</Slide>
